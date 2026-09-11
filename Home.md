@@ -1,4 +1,4 @@
-Welcome to the guaardvark wiki!
+Welcome to the **Kwik-Dev/guaardvark** wiki — a fork of [Guaardvark](https://guaardvark.com/). This page documents how I added **macOS (Apple Silicon) support** to the project.
 
 ## Case studies
 
